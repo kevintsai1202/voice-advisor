@@ -1,0 +1,6 @@
+{
+ "_說明": "讀音評分的校正。lm_weight＝扣掉多少比例的「靜音時分數」，消除語言模型對罕見字的偏見；proxy_bias＝代表字固定補分；unreliable＝怎麼換代表字都分不出對錯的詞（值＝字在詞中的位置），FAIL 降為 REVIEW。數值來源見 references/method.md。",
+ "lm_weight": 0.75,
+ "proxy_bias": {"胼": 8.0},
+ "unreliable": {"銀行": 1}
+}

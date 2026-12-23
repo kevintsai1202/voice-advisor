@@ -1,0 +1,22 @@
+{
+ "_說明": "常念錯但不是破音字，或兩岸讀音不同的詞。at＝要檢查的字在詞中的位置（預設 0）；right／right_proxies＝正確讀音與同音字；rivals＝容易念成的讀音 → 代表字；weak＝實測鑑別力不穩，最多標 REVIEW。同一個詞要檢查多個字時，值用陣列。",
+ "講": {"at": 0, "right": "jiang3", "right_proxies": ["獎"], "rivals": {"gang3": "港", "gong3": "拱", "zhang3": "掌", "jiang1": "江", "jiang4": "匠"}, "note": "港腔"},
+ "標題": {"at": 0, "right": "biao1", "right_proxies": ["鏢"], "rivals": {"biao3": "錶"}, "note": "念成表題"},
+ "題": {"at": 0, "right": "ti2", "right_proxies": ["提", "蹄"], "rivals": {"tai2": "抬"}, "note": "念成台"},
+ "表格": {"at": 1, "right": "ge2", "right_proxies": ["隔"], "rivals": {"ge1": "哥"}, "weak": true, "note": "格念一聲；曾對念對的取樣誤報"},
+ "關係": {"at": 1, "right": "xi1", "right_proxies": ["西"], "rivals": {"xi4": "細"}, "weak": true, "note": "訊號弱"},
+ "未": {"at": 0, "right": "wei4", "right_proxies": ["味", "位"], "rivals": {"mei4": "妹"}, "note": "念成妹"},
+ "任何": {"at": 1, "right": "he2", "right_proxies": ["河"], "rivals": {"hou2": "猴"}, "note": "念成猴"},
+ "軟體": {"at": 1, "right": "ti3", "right_proxies": ["體"], "rivals": {"jian4": "件"}, "note": "念成軟件；同音字就是原字，只能重生或改寫句子"},
+ "曝光": {"at": 0, "right": "pu4", "right_proxies": ["瀑"], "rivals": {"bao4": "報"}, "note": "台灣讀音"},
+ "垃圾": [{"at": 0, "right": "le4", "right_proxies": ["樂", "勒"], "rivals": {"la1": "拉"}, "note": "台灣讀音"}, {"at": 1, "right": "se4", "right_proxies": ["色"], "rivals": {"ji1": "機"}, "note": "台灣讀音"}],
+ "識": {"at": 0, "right": "shi4", "right_proxies": ["是", "事"], "rivals": {"shi2": "石"}, "note": "台灣讀音"},
+ "築": {"at": 0, "right": "zhu2", "right_proxies": ["竹"], "rivals": {"zhu4": "住"}, "note": "台灣讀音"},
+ "期": {"at": 0, "right": "qi2", "right_proxies": ["旗", "其"], "rivals": {"qi1": "七"}, "note": "台灣讀音"},
+ "企": {"at": 0, "right": "qi4", "right_proxies": ["氣", "汽"], "rivals": {"qi3": "起"}, "note": "台灣讀音"},
+ "危": {"at": 0, "right": "wei2", "right_proxies": ["圍", "維"], "rivals": {"wei1": "威"}, "note": "台灣讀音"},
+ "究": {"at": 0, "right": "jiu4", "right_proxies": ["就", "舊"], "rivals": {"jiu1": "糾"}, "note": "台灣讀音"},
+ "稽": {"at": 0, "right": "ji1", "right_proxies": ["雞"], "rivals": {"ji2": "及"}, "note": "念成集合"},
+ "頭髮": {"at": 1, "right": "fa3", "right_proxies": ["法"], "rivals": {"fa1": "發", "fa4": "琺"}, "note": "台灣讀音"},
+ "和": {"at": 0, "right": "he2", "right_proxies": ["河", "合"], "rivals": {"han4": "漢"}, "weak": true, "note": "SubTutor 覆寫表指定 he2；han4 也是台灣可接受的讀音，所以最多標 REVIEW"}
+}
