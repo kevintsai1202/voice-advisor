@@ -107,3 +107,4 @@ python $S library import-subtutor pron-errors.json
 - 下載時出現 Hugging Face 未登入警告是正常的，不影響結果。
 - 報告裡的 `rival` 是「最強的競爭讀音」，不是實際聽到的讀音；判定看 `margin`（正確讀音代表字分數減競爭讀音分數，正值越大越確定）與 `verdict`。
 - 錯誤庫務必用 `VOICE_ADVISOR_HOME` 指到持久目錄，雲端容器重置會清掉預設的 `~/.voice-advisor`。
+- 輕聲實例（2026-12-23）：Fish 凱文大叔音色把輕聲「著」念成「住」（zhu4），換同音字「遮」（一聲）仍不自然，拼音標記 `<|phoneme_start|>zhe5<|phoneme_end|>` 最好。用 `library add "著" "<|phoneme_start|>zhe5<|phoneme_end|>"` 記給該聲音後，plan 只會套用在判讀為 zhe5 的位置，「著名／著作」不受影響（已驗證）。
