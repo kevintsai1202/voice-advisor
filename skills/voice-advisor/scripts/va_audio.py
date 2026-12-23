@@ -136,14 +136,14 @@ def check_pron(path, item, scorer):
             default = core.table("polyphones.json").get(t["char"], {}).get("default")
             items.append(dict(base, verdict="skipped" if t["expected"] == default else "review", note="unchecked"))
             continue
-        other, heard = max(rivals)
+        other, rival = max(rivals)
         m = round(max(val(t, c) for c in t["right_proxies"][:k]) - other, 2)
         conf = t["source"] == "confusable"
         v = "fail" if m < FAIL_MARGIN else "review" if m < (CONFUSABLE_REVIEW if conf else REVIEW_MARGIN) else "pass"
         shaky = t["word"] and cal["unreliable"].get(t["word"]) == t["pos"] - t["start"]
         if v == "fail" and (t.get("weak") or shaky):
             v = "review"
-        items.append(dict(base, heard=heard, margin=m, verdict=v))
+        items.append(dict(base, rival=rival, margin=m, verdict=v))
     vs = {i["verdict"] for i in items}
     return dict(verdict="fail" if "fail" in vs else "review" if "review" in vs else "pass", items=items)
 

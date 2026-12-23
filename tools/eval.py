@@ -33,5 +33,5 @@ for c in json.loads((d / "cases.json").read_text(encoding="utf-8"))["cases"][k::
         x = next(i for i in r["items"] if i["pos"] == c["idx"])
         count[tag][x["verdict"]] = count[tag].get(x["verdict"], 0) + 1
         if (x["verdict"] == "fail") != (tag == "wrong"):
-            print("  ", tag, c["text"], x.get("heard"), x.get("margin"), x["verdict"])
+            print("  ", tag, c["text"], x.get("rival"), x.get("margin"), x["verdict"])
 print(f"k={a.k} 念錯的音檔 {count['wrong']}；念對的音檔 {count['right']}；{time.time() - t0:.0f} 秒")

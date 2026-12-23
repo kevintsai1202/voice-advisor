@@ -100,3 +100,10 @@ python $S library import-subtutor pron-errors.json
 - 判讀以台灣讀音為準。
 
 原理、門檻來源與擴充詞表的方法見 [references/method.md](references/method.md)。
+
+## 環境實測筆記（2026-12-23，Linux VM）
+- 系統 Python 常被 PEP 668 鎖住裝不了套件，或缺 `faster-whisper` 只能跑輕量模式。完整模式請用 venv 的 Python 執行本技能（先在 venv 裝 `requirements.txt`），`doctor` 要用同一個 Python 跑才準。
+- 首次 `check` 會下載約 480 MB 模型（實測約 2 分鐘）；之後 CPU 檢查一句約 15–20 秒。句數多時先把這個時間算進去，不要逐句等。
+- 下載時出現 Hugging Face 未登入警告是正常的，不影響結果。
+- 報告裡的 `rival` 是「最強的競爭讀音」，不是實際聽到的讀音；判定看 `margin`（正確讀音代表字分數減競爭讀音分數，正值越大越確定）與 `verdict`。
+- 錯誤庫務必用 `VOICE_ADVISOR_HOME` 指到持久目錄，雲端容器重置會清掉預設的 `~/.voice-advisor`。

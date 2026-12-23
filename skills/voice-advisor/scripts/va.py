@@ -44,7 +44,7 @@ def scorer(a):
 
 def show(r):
     """印一句的結果，回退出碼。"""
-    bad = [f"{i['char']}({i['expected']}→{i.get('heard', '未檢查')} {i.get('margin', '')})" for i in r["pron"]["items"] if i["verdict"] in ("fail", "review")]
+    bad = [f"{i['char']}({i['expected']}→{i.get('rival', '未檢查')} {i.get('margin', '')})" for i in r["pron"]["items"] if i["verdict"] in ("fail", "review")]
     bad += [i["code"] for i in r["wave"]["issues"]] + ([r["pron"]["note"]] if r["pron"].get("note") else [])
     print(f"{r['verdict'].upper():10} {r['id']}  {' '.join(bad)}", flush=True)
     return {"pass": 0, "fail": 1}.get(r["verdict"], 2)

@@ -61,3 +61,9 @@ python -m pytest tests
 ## 授權
 
 MIT。同音字表由 [g2pW](https://github.com/GitYCC/g2pW)、[pypinyin](https://github.com/mozillazg/python-pinyin) 與 [jieba](https://github.com/fxsjy/jieba) 的資料整理而成。
+
+## 環境筆記（2026-12-23 實測）
+
+- 系統 Python 缺 `faster-whisper` 或被 PEP 668 鎖住時，用 venv 的 Python 裝 `requirements.txt` 並執行技能，`doctor` 也要用同一個 Python。
+- 首次檢查下載約 480 MB 模型（約 2 分鐘），之後 CPU 檢查一句約 15–20 秒。
+- 報告欄位 `rival` 是最強競爭讀音，判定看 `margin` 與 `verdict`。
